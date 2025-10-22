@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Safihur Rahuman | SAP Business One Consultant</title>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+<style>
+  body {
+    font-family: "Segoe UI", Arial, sans-serif;
+    background: #f5f7fb;
+    margin: 0;
+    padding: 0;
+    color: #222;
+  }
+  header {
+    background: linear-gradient(135deg, #003366, #0055a4);
+    color: #fff;
+    padding: 60px 20px 40px;
+    text-align: center;
+  }
+  header h1 {
+    font-size: 2.2rem;
+    margin: 0;
+    letter-spacing: 1px;
+  }
+  header p {
+    margin: 10px 0;
+    font-size: 1.1rem;
+  }
+  .contact {
+    margin-top: 10px;
+  }
+  .contact a {
+    color: #fff;
+    text-decoration: none;
+    margin: 0 10px;
+  }
+  .download-btn {
+    display: inline-block;
+    margin-top: 15px;
+    padding: 10px 20px;
+    background: #fff;
+    color: #003366;
+    border-radius: 25px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: 0.3s;
+  }
+  .download-btn:hover {
+    background: #eaf2ff;
+  }
+
+  main {
+    max-width: 1000px;
+    margin: 40px auto;
+    padding: 0 20px;
+  }
+  section {
+    background: #fff;
+    margin-bottom: 25px;
+    padding: 25px;
+    border-radius: 10px;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+  }
+  h2 {
+    color: #003366;
+    border-left: 5px solid #0055a4;
+    padding-left: 10px;
+    margin-bottom: 15px;
+  }
+  ul {
+    margin: 0;
+    padding-left: 20px;
+  }
+  li { margin-bottom: 6px; }
+
+  .sub {
+    font-weight: bold;
+  }
+
+  .project {
+    margin-bottom: 20px;
+  }
+  .project h3 {
+    color: #0055a4;
+    margin-bottom: 5px;
+  }
+  .project p strong {
+    color: #333;
+  }
+
+  footer {
+    text-align: center;
+    padding: 20px;
+    background: #003366;
+    color: #fff;
+    font-size: 0.9rem;
+  }
+
+  @media (max-width: 700px) {
+    header h1 {
+      font-size: 1.8rem;
+    }
+    .download-btn {
+      font-size: 0.9rem;
+    }
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <h1>Safihur Rahuman M</h1>
+  <p>SAP Business One Consultant | SAP B1, S/4 HANA MM, SuccessFactors EC</p>
+  <div class="contact">
+    <a href="mailto:safi.npm@gmail.com"><i class="fa-solid fa-envelope"></i> safi.npm@gmail.com</a> |
+    <a href="tel:+971567441534"><i class="fa-solid fa-phone"></i> +971 56 744 1534</a>
+  </div>
+  <a href="Safihur_SAP BUSINESS ONE CONSULTANT.pdf" class="download-btn" download><i class="fa-solid fa-file-pdf"></i> Download PDF</a>
+</header>
+
+<main>
+  <section>
+    <h2>Profile Summary</h2>
+    <p>11+ years of experience specializing in SAP Business One (HANA & SQL) implementations, technical & functional support, and report customization. Strong expertise in Crystal Reports, Layout design, Data Migration (DTW), and Intercompany Integration.</p>
+    <p>Proficient in SAP S/4 HANA MM and SAP SuccessFactors EC, with proven success in managing ERP solutions across manufacturing, contracting, and real estate sectors in the UAE.</p>
+  </section>
+
+  <section>
+    <h2>Core Skills</h2>
+    <p><span class="sub">SAP Modules:</span> Administration, Master Data, Purchasing–AP, Sales–AR, Inventory, Financials, HR, Payroll, Project Management, Banking, CRM, Production</p>
+    <p><span class="sub">Technical Skills:</span> Crystal Reports, PLD, DTW, UDF/UDO/FMS, HANA & SQL Backups, Integration Framework</p>
+    <p><span class="sub">Add-ons:</span> Real Estate, Payroll, HRMS (VOLT), Project Management, BOQ, Intercompany</p>
+    <p><span class="sub">Tools:</span> SAP Lumira, XL Reporter, MS SQL Server, Visual Studio .NET (C#, ASP.NET)</p>
+    <p><span class="sub">Other Expertise:</span> Report Customization, Data Migration, Authorization Setup, Intercompany Transactions</p>
+  </section>
+
+  <section>
+    <h2>Industries & SAP Versions</h2>
+    <p><strong>Industries:</strong> Manufacturing, Real Estate, Construction, Oil & Gas, Trading, Building Material, Educational, Cold Storage, Hospitality, Logistics</p>
+    <p><strong>Versions:</strong> SAP B1 (SQL & HANA): 8.0, 9.0, 9.1, 9.2, 9.3, 10.0</p>
+  </section>
+
+  <section>
+    <h2>Project Portfolio</h2>
+
+    <div class="project">
+      <h3>1. MOBH Holding Group LLC – Dubai, UAE</h3>
+      <p><strong>Role:</strong> SAP B1 Techno-Functional Consultant | <strong>Duration:</strong> Jan 2022 – Present</p>
+      <ul>
+        <li>Supporting SAP B1 modules including Real Estate & Payroll Add-ons.</li>
+        <li>Developed complex Crystal Reports and print layouts.</li>
+        <li>Managed user authorizations, licenses, and DTW imports.</li>
+        <li>Automated data display using FMS and UDF customization.</li>
+        <li>Maintained daily HANA schema & instance backups.</li>
+        <li>Supported HRMS SAP Add-on & ESS system.</li>
+        <li>Configured Intercompany Transactions in Integration Framework.</li>
+      </ul>
+    </div>
+
+    <div class="project">
+      <h3>2. Tiger Contracting Co. LLC & Tiger Industries – Sharjah, UAE</h3>
+      <p><strong>Role:</strong> SAP B1 Implementation & Support Consultant | <strong>Duration:</strong> Jan 2020 – Jan 2022</p>
+      <ul>
+        <li>Led SAP B1 implementation for contracting and industries divisions.</li>
+        <li>Handled DTW imports, BOQ uploads, and Project Add-on setup.</li>
+        <li>Integrated VOLT HRMS with SAP B1 for payroll & attendance.</li>
+        <li>Created detailed payroll, cost center, and project reports.</li>
+        <li>Maintained system backups and coordinated SAP support.</li>
+      </ul>
+    </div>
+
+    <div class="project">
+      <h3>3. ZPMC Middle East – Jebel Ali, Dubai</h3>
+      <p><strong>Role:</strong> SAP B1 Consultant | <strong>Duration:</strong> May 2019 – Jan 2020</p>
+      <ul>
+        <li>Developed user-defined reports using Crystal Reports.</li>
+        <li>Managed multi-branch setup within a single SAP database.</li>
+        <li>Provided full-cycle support for purchasing, sales, and finance modules.</li>
+      </ul>
+    </div>
+
+    <div class="project">
+      <h3>4. Fabtech International Ltd – JAFZA, Dubai</h3>
+      <p><strong>Role:</strong> SAP B1 Implementation & Developer | <strong>Duration:</strong> Jan 2014 – Apr 2018</p>
+      <ul>
+        <li>Implemented all SAP modules for fabrication and contracting operations.</li>
+        <li>Customized reports for project and HR modules.</li>
+        <li>Designed Intercompany transaction setup & notifications.</li>
+        <li>Integrated biometric attendance with SAP Payroll systems.</li>
+        <li>Developed Power BI dashboards and high-level management reports.</li>
+      </ul>
+    </div>
+  </section>
+
+  <section>
+    <h2>Certifications</h2>
+    <ul>
+      <li>SAP Business One Certificate</li>
+      <li>SAP S/4 HANA MM (Material Management)</li>
+      <li>SAP SuccessFactors EC (Employee Central)</li>
+      <li>ISTQB Certified Tester – Foundation Level</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>Education</h2>
+    <p><strong>Bachelor of Technology (B.Tech) – Information Technology</strong><br>
+    Anna University, Chennai, India</p>
+  </section>
+
+  <section>
+    <h2>Technical Portfolio Add-on</h2>
+    <ul>
+      <li><strong>Support Portal Application:</strong> ASP.NET C#, SQL Server – IT helpdesk & reporting.</li>
+      <li><strong>FIMS Online ERP:</strong> Web-based ERP using .NET & SQL for internal operations.</li>
+      <li><strong>Attendance Integration:</strong> Linked biometric devices with SAP/VOLT Payroll systems.</li>
+    </ul>
+  </section>
+</main>
+
+<footer>
+  <p>© 2025 Safihur Rahuman | SAP Business One Consultant | Dubai, UAE</p>
+</footer>
+
+</body>
+</html>
